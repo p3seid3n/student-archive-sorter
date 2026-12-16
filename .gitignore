@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+*.sqlite*
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.pdf
+*.webp
+*.bmp
+*.csv
+.env
+output/
+archive/
